@@ -6,4 +6,7 @@ this is new name added!
 dfsafas
 this is feature added!
 monitor is added!
+<<<<<<< Updated upstream
 fasdfad
+=======
+>>>>>>> Stashed changes
